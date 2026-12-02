@@ -2,7 +2,7 @@
 
 ## Live Demo
 
-[Open the Live Fraud Detection Dashboard](https://fraud-detection-risk-analytics-hfrthywtxuhlfgpneg7q7s.streamlit.app/)
+[Open the Live Fraud Detection Dashboard]([https://fraud-detection-risk-analytics-hfrthywtxuhlfgpneg7q7s.streamlit.app/](https://aditrs123-fraud-detection.streamlit.app))
 
 An end-to-end machine learning application that detects potentially fraudulent credit card transactions using Python and Scikit-learn.
 
